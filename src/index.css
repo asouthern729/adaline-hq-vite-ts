@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Coming+Soon&family=Indie+Flower&family=Walter+Turncoat&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: valentine;
+}
+
+@theme {
+  --font-indie-flower: "Indie Flower", cursive;
+  --font-coming-soon: "Coming Soon", sans-serif;
+  --font-walter-turncoat: "Walter Turncoat", sans-serif;
+}
